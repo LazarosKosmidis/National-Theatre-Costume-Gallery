@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 86 86" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-miterlimit:10;">
+    <g transform="matrix(1,0,0,1,-925.691,-4679.68)">
+        <g transform="matrix(0,1,-1,0,1004.92,4688.73)">
+            <ellipse cx="33.627" cy="36.554" rx="32.627" ry="32.627" style="fill-opacity:0.19;stroke:white;stroke-width:2px;"/>
+        </g>
+        <g transform="matrix(1,0,0,-1,925.912,4841.86)">
+            <path d="M41.202,89.257L45.021,86.864L41.436,84.486" style="fill:none;fill-rule:nonzero;stroke:white;stroke-width:3px;stroke-linejoin:round;stroke-miterlimit:4;"/>
+        </g>
+        <g transform="matrix(1,0,0,-1,925.912,4692.99)">
+            <path d="M45.02,0.869L41.201,3.262L44.786,5.64" style="fill:none;fill-rule:nonzero;stroke:white;stroke-width:3px;stroke-linejoin:round;stroke-miterlimit:4;"/>
+        </g>
+        <g transform="matrix(1,-2.5014e-17,2.00766e-17,-0.966553,985.568,4717.76)">
+            <path d="M1.107,2.215C1.254,2.215 1.395,2.187 1.531,2.13C1.667,2.074 1.787,1.994 1.89,1.89C1.994,1.787 2.074,1.667 2.13,1.531C2.187,1.395 2.215,1.254 2.215,1.107C2.215,0.961 2.187,0.819 2.13,0.684C2.074,0.548 1.994,0.428 1.89,0.324C1.787,0.221 1.667,0.14 1.531,0.084C1.395,0.028 1.254,0 1.107,0C0.961,0 0.819,0.028 0.684,0.084C0.548,0.14 0.428,0.221 0.324,0.324C0.221,0.428 0.14,0.548 0.084,0.684C0.028,0.819 0,0.961 0,1.107C0,1.254 0.028,1.395 0.084,1.531C0.14,1.667 0.221,1.787 0.324,1.89C0.428,1.994 0.548,2.074 0.684,2.13C0.819,2.187 0.961,2.215 1.107,2.215Z" style="fill:none;fill-rule:nonzero;stroke:white;stroke-width:0.51px;stroke-linecap:butt;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,2.14817,2.94894)">
+            <g transform="matrix(17,0,0,17,979.412,4725.42)">
+            </g>
+            <text x="951.362px" y="4725.43px" style="font-family:'Helvetica-Light', 'Helvetica', sans-serif;font-weight:300;font-size:17px;fill:white;">3<tspan x="960.661px 969.96px " y="4725.43px 4725.43px ">60</tspan></text>
+        </g>
+    </g>
+</svg>

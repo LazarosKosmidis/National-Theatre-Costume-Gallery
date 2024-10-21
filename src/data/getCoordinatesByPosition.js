@@ -1,0 +1,38 @@
+export function getCoordinatesByPosition(position, exhibition) {
+  if (position === null || position === undefined) return { x: 0, y: 0, z: 0 };
+  if (position > exhibition.data.length || position <= 0) return { x: 0, y: 0, z: 0 };
+  if (position === 1) return { x: -1, y: 1, z: -1 };
+  if (position === 2) return { x: -1, y: 1, z: -2 };
+  if (position === 3) return { x: -1, y: 1, z: -3 };
+  if (position === 4) return { x: -2, y: 1, z: -1 };
+  if (position === 5) return { x: -2, y: 1, z: -2 };
+  if (position === 6) return { x: -2, y: 1, z: -3 };
+  if (position === 7) return { x: -3, y: 1, z: -1 };
+  if (position === 8) return { x: -3, y: 1, z: -2 };
+  if (position === 9) return { x: -1, y: 1, z: 1 };
+  if (position === 10) return { x: -1, y: 1, z: 2 };
+  if (position === 11) return { x: -1, y: 1, z: 3 };
+  if (position === 12) return { x: -2, y: 1, z: 1 };
+  if (position === 13) return { x: -2, y: 1, z: 2 };
+  if (position === 14) return { x: -2, y: 1, z: 3 };
+  if (position === 15) return { x: -3, y: 1, z: 1 };
+  if (position === 16) return { x: -3, y: 1, z: 2 };
+  if (position === 17) return { x: 1, y: 1, z: -1 };
+  if (position === 18) return { x: 1, y: 1, z: -2 };
+  if (position === 19) return { x: 1, y: 1, z: -3 };
+  if (position === 20) return { x: 2, y: 1, z: -1 };
+  if (position === 21) return { x: 2, y: 1, z: -2 };
+  if (position === 22) return { x: 2, y: 1, z: -3 };
+  if (position === 23) return { x: 3, y: 1, z: -1 };
+  if (position === 24) return { x: 3, y: 1, z: -2 };
+  if (position === 25) return { x: 1, y: 1, z: 1 };
+  if (position === 26) return { x: 1, y: 1, z: 2 };
+  if (position === 27) return { x: 1, y: 1, z: 3 };
+  if (position === 28) return { x: 2, y: 1, z: 1 };
+  if (position === 29) return { x: 2, y: 1, z: 2 };
+  if (position === 30) return { x: 2, y: 1, z: 3 };
+  if (position === 31) return { x: 3, y: 1, z: 1 };
+  if (position === 32) return { x: 3, y: 1, z: 2 };
+  if (position === 33) return { x: 0, y: 1, z: -4.44 };
+  if (position === 34) return { x: 0, y: 1, z: 4.9 };
+}

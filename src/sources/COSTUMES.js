@@ -1,0 +1,198 @@
+const COSTUMEHEIGHT = 2.5;
+const step = 1;
+const COSTUMEMATRIX = 6.5 * step;
+
+export const COSTUMES = [
+  {
+    id: 0,
+    position: [COSTUMEMATRIX * -1, COSTUMEHEIGHT, COSTUMEMATRIX * -3],
+    path: "./textures/costumes/30 WEBP_Costumes/2-366-ORESTIS/",
+    picturesName: "2-366-ORESTIS",
+  },
+  {
+    id: 1,
+    position: [COSTUMEMATRIX * -2, COSTUMEHEIGHT, COSTUMEMATRIX * -3],
+    path: "./textures/costumes/30 WEBP_Costumes/19-271-MENELAOS/",
+    picturesName: "19-271-MENELAOS",
+  },
+  {
+    id: 2,
+    position: [COSTUMEMATRIX * -1, COSTUMEHEIGHT, COSTUMEMATRIX * -2],
+    path: "./textures/costumes/30 WEBP_Costumes/2-366-ORESTIS1/",
+    picturesName: "2-366-ORESTIS",
+  },
+  {
+    id: 3,
+    position: [COSTUMEMATRIX * -2, COSTUMEHEIGHT, COSTUMEMATRIX * -2],
+    path: "./textures/costumes/30 WEBP_Costumes/69-594-JULIET/",
+    picturesName: "69-594-JULIET",
+  },
+  {
+    id: 4,
+    position: [COSTUMEMATRIX * -3, COSTUMEHEIGHT, COSTUMEMATRIX * -2],
+    path: "./textures/costumes/30 WEBP_Costumes/19-271-MENELAOS1/",
+    picturesName: "19-271-MENELAOS",
+  },
+  {
+    id: 5,
+    position: [COSTUMEMATRIX * -1, COSTUMEHEIGHT, COSTUMEMATRIX * -1],
+    path: "./textures/costumes/30 WEBP_Costumes/162-179-OBERON1/",
+    picturesName: "162-179-OBERON",
+  },
+  {
+    id: 6,
+    position: [COSTUMEMATRIX * -2, COSTUMEHEIGHT, COSTUMEMATRIX * -1],
+    path: "./textures/costumes/30 WEBP_Costumes/177-311-KLITEMNISTRA/",
+    picturesName: "177-311-KLITEMNISTRA",
+  },
+  {
+    id: 7,
+    position: [COSTUMEMATRIX * -3, COSTUMEHEIGHT, COSTUMEMATRIX * -1],
+    path: "./textures/costumes/30 WEBP_Costumes/177-311-KLITEMNISTRA1/",
+    picturesName: "177-311-KLITEMNISTRA",
+  },
+  {
+    id: 8,
+    position: [COSTUMEMATRIX * 2, COSTUMEHEIGHT, COSTUMEMATRIX * -3],
+    path: "./textures/costumes/30 WEBP_Costumes/69-594-JULIET1/",
+    picturesName: "69-594-JULIET",
+  },
+  {
+    id: 9,
+    position: [COSTUMEMATRIX * 1, COSTUMEHEIGHT, COSTUMEMATRIX * -3],
+    path: "./textures/costumes/30 WEBP_Costumes/162-179-OBERON2/",
+    picturesName: "162-179-OBERON",
+  },
+  {
+    id: 10,
+    position: [COSTUMEMATRIX * 2, COSTUMEHEIGHT, COSTUMEMATRIX * -2],
+    path: "./textures/costumes/30 WEBP_Costumes/179-731-OEDIPUS/",
+    picturesName: "179-731-OEDIPUS",
+  },
+  {
+    id: 11,
+    position: [COSTUMEMATRIX * 1, COSTUMEHEIGHT, COSTUMEMATRIX * -2],
+    path: "./textures/costumes/30 WEBP_Costumes/179-731-OEDIPUS1/",
+    picturesName: "179-731-OEDIPUS",
+  },
+  {
+    id: 12,
+    position: [COSTUMEMATRIX * 3, COSTUMEHEIGHT, COSTUMEMATRIX * -2],
+    path: "./textures/costumes/30 WEBP_Costumes/181-752-KLITEMNISTRA/",
+    picturesName: "181-752-KLITEMNISTRA",
+  },
+  {
+    id: 13,
+    position: [COSTUMEMATRIX * 3, COSTUMEHEIGHT, COSTUMEMATRIX * -1],
+    path: "./textures/costumes/30 WEBP_Costumes/215-638-LURAS/",
+    picturesName: "215-638-LURAS",
+  },
+  {
+    id: 14,
+    position: [COSTUMEMATRIX * 2, COSTUMEHEIGHT, COSTUMEMATRIX * -1],
+    path: "./textures/costumes/30 WEBP_Costumes/181-752-KLITEMNISTRA1/",
+    picturesName: "181-752-KLITEMNISTRA",
+  },
+  {
+    id: 15,
+    position: [COSTUMEMATRIX * 1, COSTUMEHEIGHT, COSTUMEMATRIX * -1],
+    path: "./textures/costumes/30 WEBP_Costumes/162-179-OBERON3/",
+    picturesName: "162-179-OBERON",
+  },
+  {
+    id: 16,
+    position: [COSTUMEMATRIX * -1, COSTUMEHEIGHT, COSTUMEMATRIX * 1],
+    path: "./textures/costumes/30 WEBP_Costumes/350-783-LUDVIG/",
+    picturesName: "350-783-LUDVIG",
+  },
+  {
+    id: 17,
+    position: [COSTUMEMATRIX * -1, COSTUMEHEIGHT, COSTUMEMATRIX * 2],
+    path: "./textures/costumes/30 WEBP_Costumes/350-783-LUDVIG1/",
+    picturesName: "350-783-LUDVIG",
+  },
+  {
+    id: 18,
+    position: [COSTUMEMATRIX * -1, COSTUMEHEIGHT, COSTUMEMATRIX * 3],
+    path: "./textures/costumes/30 WEBP_Costumes/WEBP_mov_forema1/",
+    picturesName: "1",
+  },
+  {
+    id: 19,
+    position: [COSTUMEMATRIX * -2, COSTUMEHEIGHT, COSTUMEMATRIX * 1],
+    path: "./textures/costumes/30 WEBP_Costumes/1",
+    picturesName: "1",
+  },
+  {
+    id: 20,
+    position: [COSTUMEMATRIX * -2, COSTUMEHEIGHT, COSTUMEMATRIX * 2],
+    path: "./textures/costumes/30 WEBP_Costumes/1",
+    picturesName: "1",
+  },
+  {
+    id: 21,
+    position: [COSTUMEMATRIX * -2, COSTUMEHEIGHT, COSTUMEMATRIX * 3],
+    path: "./textures/costumes/30 WEBP_Costumes/215-638-LURAS1/",
+    picturesName: "215-638-LURAS",
+  },
+  {
+    id: 22,
+    position: [COSTUMEMATRIX * -3, COSTUMEHEIGHT, COSTUMEMATRIX * 1],
+    path: "./textures/costumes/30 WEBP_Costumes/181-752-KLITEMNISTRA2/",
+    picturesName: "181-752-KLITEMNISTRA",
+  },
+  {
+    id: 23,
+    position: [COSTUMEMATRIX * -3, COSTUMEHEIGHT, COSTUMEMATRIX * 2],
+    path: "./textures/costumes/30 WEBP_Costumes/355-875-LISISTRATI/",
+    picturesName: "355-875-LISISTRATI",
+  },
+  {
+    id: 24,
+    position: [COSTUMEMATRIX * 1, COSTUMEHEIGHT, COSTUMEMATRIX * 1],
+    path: "./textures/costumes/30 WEBP_Costumes/2-366-ORESTIS2/",
+    picturesName: "2-366-ORESTIS",
+  },
+  {
+    id: 25,
+    position: [COSTUMEMATRIX * 2, COSTUMEHEIGHT, COSTUMEMATRIX * 1],
+    path: "./textures/costumes/30 WEBP_Costumes/2-366-ORESTIS3/",
+    picturesName: "2-366-ORESTIS",
+  },
+  {
+    id: 26,
+    position: [COSTUMEMATRIX * 3, COSTUMEHEIGHT, COSTUMEMATRIX * 1],
+    path: "./textures/costumes/30 WEBP_Costumes/19-271-MENELAOS2/",
+    picturesName: "19-271-MENELAOS",
+  },
+  {
+    id: 27,
+    position: [COSTUMEMATRIX * 1, COSTUMEHEIGHT, COSTUMEMATRIX * 2],
+    path: "./textures/costumes/30 WEBP_Costumes/19-271-MENELAOS3/",
+    picturesName: "19-271-MENELAOS",
+  },
+  {
+    id: 28,
+    position: [COSTUMEMATRIX * 2, COSTUMEHEIGHT, COSTUMEMATRIX * 2],
+    path: "./textures/costumes/30 WEBP_Costumes/69-594-JULIET2/",
+    picturesName: "69-594-JULIET",
+  },
+  {
+    id: 29,
+    position: [COSTUMEMATRIX * 3, COSTUMEHEIGHT, COSTUMEMATRIX * 2],
+    path: "./textures/costumes/30 WEBP_Costumes/69-594-JULIET3/",
+    picturesName: "69-594-JULIET",
+  },
+  {
+    id: 30,
+    position: [COSTUMEMATRIX * 1, COSTUMEHEIGHT, COSTUMEMATRIX * 3],
+    path: "./textures/costumes/30 WEBP_Costumes/162-179-OBERON2/",
+    picturesName: "162-179-OBERON",
+  },
+  {
+    id: 31,
+    position: [COSTUMEMATRIX * 2, COSTUMEHEIGHT, COSTUMEMATRIX * 3],
+    path: "./textures/costumes/30 WEBP_Costumes/355-875-LISISTRATI1/",
+    picturesName: "355-875-LISISTRATI",
+  },
+];
