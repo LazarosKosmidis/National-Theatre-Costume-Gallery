@@ -83,7 +83,7 @@ export default function Experience() {
       <CameraButtonBar />
       <Volume />
 
-      <Logo />
+      {/* <Logo /> */}
       <HelperPopUp />
       {!loadedModels && <LoadingScreen />}
       {/* <Costumes_Catalogue /> */}

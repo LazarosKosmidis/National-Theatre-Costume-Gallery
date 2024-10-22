@@ -45,7 +45,7 @@ function LoadingScreen() {
         draggable="false"
         onContextMenu={(e) => e.preventDefault()}
       />
-      <Logo draggable="false" onContextMenu={(e) => e.preventDefault()} />
+      {/* <Logo draggable="false" onContextMenu={(e) => e.preventDefault()} /> */}
       <Box
         sx={{
           position: "absolute",

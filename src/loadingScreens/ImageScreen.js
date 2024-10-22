@@ -120,7 +120,7 @@ const ImageScreen = ({ setRenderScreen, renderScreen }) => {
       onContextMenu={(e) => e.preventDefault()}>
       <img src="./textures/StartingScreen/first_screen.jpg" alt="Starting Screen" style={imageStyle} draggable="false" />
 
-      <Logo />
+      {/* <Logo /> */}
 
       <Box
         sx={{

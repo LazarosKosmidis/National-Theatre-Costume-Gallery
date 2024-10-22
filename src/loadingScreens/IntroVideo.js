@@ -46,7 +46,7 @@ const IntroVideo = ({ setRenderScreen }) => {
         <source src="./video/etniko_intro.mp4" type="video/mp4" />
         Your browser does not support the video tag.
       </video>
-      <Logo />
+      {/* <Logo /> */}
       {/* <Box
         sx={{
           width: "100%",

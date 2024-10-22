@@ -252,7 +252,7 @@ const MenuUi = () => {
               style={{
                 background: "transparent",
               }}
-              href="http://194.177.217.106/"
+              // href="http://194.177.217.106/"
               target="_blank"
               rel="noopener noreferrer">
               <Typography
@@ -420,7 +420,7 @@ const MenuUi = () => {
 
                       icon: <FacebookIcon />,
                       onClick: () => {
-                        window.open("https://www.facebook.com/EthnikoTheatro/");
+                        // window.open("https://www.facebook.com/EthnikoTheatro/");
                       },
                     },
                     {
@@ -444,7 +444,7 @@ const MenuUi = () => {
                         </SvgIcon>
                       ),
                       onClick: () => {
-                        window.open("https://twitter.com/i/flow/login?redirect_after_login=%2FGNTheatre%2F");
+                        // window.open("https://twitter.com/i/flow/login?redirect_after_login=%2FGNTheatre%2F");
                       },
                     },
                     {
@@ -452,14 +452,14 @@ const MenuUi = () => {
 
                       icon: <YouTubeIcon />,
                       onClick: () => {
-                        window.open("https://www.youtube.com/channel/UCmOXQARlyN5W0iJ3gB7vezA");
+                        // window.open("https://www.youtube.com/channel/UCmOXQARlyN5W0iJ3gB7vezA");
                       },
                     },
                     {
                       name: "Instagram",
                       icon: <InstagramIcon />,
                       onClick: () => {
-                        window.open("https://www.instagram.com/g.n.theatre/");
+                        // window.open("https://www.instagram.com/g.n.theatre/");
                       },
                     },
                   ].map((item, index) => (
@@ -503,7 +503,7 @@ const MenuUi = () => {
               // Adjust the value based on your preference
             }}
             ref={infoMuseumRef}>
-            <div>
+            {/* <div>
               <Typography
                 sx={{
                   textOverflow: "ellipsis",
@@ -521,7 +521,7 @@ const MenuUi = () => {
               <div style={{ fontWeight: "bold", fontSize: "clamp(10px, 1.4vmin, 20px)" }}>
                 © {locale === "GR" ? "Εθνικό Θέατρο 2023" : "National Theatre of Greece 2023"}
               </div>
-            </div>
+            </div> */}
           </CardContent>
 
           <IconButton

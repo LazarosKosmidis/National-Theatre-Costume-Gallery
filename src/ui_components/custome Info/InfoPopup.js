@@ -153,7 +153,7 @@ const InfoPopup = () => {
               rel="noopener noreferrer"
               sx={{ display: isTextExpanded ? "none" : "block" }} // hide button when isTextExpanded is true
             >
-              {locale === "GR" ? (
+              {/* {locale === "GR" ? (
                 <Typography fontSize={15} color="grey">
                   {isTextExpanded ? infoPopupShowLess.el : infoPopupShowMore.el}
                 </Typography>
@@ -161,7 +161,7 @@ const InfoPopup = () => {
                 <Typography fontSize={15} color="grey">
                   {isTextExpanded ? infoPopupShowLess.en : infoPopupShowMore.en}
                 </Typography>
-              )}
+              )} */}
             </Button>
           </CardActions>
         </Box>
