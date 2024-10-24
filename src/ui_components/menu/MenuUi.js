@@ -264,7 +264,7 @@ const MenuUi = () => {
                 {locale === "GR" ? costumesButton.el : costumesButton.en}
               </Typography>
             </Button>
-          </CardActions>
+          </CardActions> 
 
           <CardActions
             sx={{
@@ -297,197 +297,7 @@ const MenuUi = () => {
               </Typography>
             </Button>
           </CardActions>
-
-          <CardActions
-            sx={{
-              opacity: 0,
-              display: "fixed",
-              width: "70%",
-              boxSizing: "border-box",
-              position: "absolute",
-              bottom: MenuForPhones ? "12%" : "10%",
-              left: "15%",
-            }}
-            ref={socailButtonsRef}
-            onContextMenu={(e) => e.preventDefault()}>
-            {!RemoveIcons &&
-              (MenuForPhones ? (
-                <Grid
-                  container
-                  sx={{
-                    justifyContent: "space-evenly",
-                    width: "100%",
-                  }}>
-                  {[
-                    {
-                      name: "Facebook",
-
-                      icon: (
-                        <FacebookIcon
-                          sx={{ width: MenuForPhones ? "clamp(80%,3vmin,100%)" : "100%", height: MenuForPhones ? "clamp(80%,3vmin,100%)" : "100%" }}
-                        />
-                      ),
-                      onClick: () => { },
-                    },
-                    {
-                      name: "X",
-
-                      icon: (
-                        <SvgIcon
-                          sx={{
-                            width: "65%",
-                            height: "65%",
-                          }}>
-                          <svg
-                            xmlns="http://www.w3.org/2000/svg"
-                            shape-rendering="geometricPrecision"
-                            text-rendering="geometricPrecision"
-                            image-rendering="optimizeQuality"
-                            fill-rule="evenodd"
-                            clip-rule="evenodd"
-                            viewBox="0 0 512 462.799">
-                            <path
-                              fill-rule="nonzero"
-                              d="M403.229 0h78.506L310.219 196.04 512 462.799H354.002L230.261 301.007 88.669 462.799h-78.56l183.455-209.683L0 0h161.999l111.856 147.88L403.229 0zm-27.556 415.805h43.505L138.363 44.527h-46.68l283.99 371.278z"
-                            />
-                          </svg>
-                        </SvgIcon>
-                      ),
-                      onClick: () => {
-                        /* Handle Twitter button click */
-                      },
-                    },
-                    {
-                      name: "Youtube",
-
-                      icon: (
-                        <YouTubeIcon
-                          sx={{ width: MenuForPhones ? "clamp(80%,3vmin,100%)" : "100%", height: MenuForPhones ? "clamp(80%,3vmin,100%)" : "100%" }}
-                        />
-                      ),
-                      onClick: () => {
-                        /* Handle YouTube button click */
-                      },
-                    },
-                    {
-                      name: "Instagram",
-
-                      icon: (
-                        <InstagramIcon
-                          sx={{ width: MenuForPhones ? "clamp(80%,3vmin,100%)" : "100%", height: MenuForPhones ? "clamp(80%,3vmin,100%)" : "100%" }}
-                        />
-                      ),
-                      onClick: () => {
-                        /* Handle Instagram button click */
-                      },
-                    },
-                  ].map((item, index) => (
-                    <Grid
-                      item
-                      key={index}
-                      xs={3}
-                      md={3}
-                      lg={3}
-                      sx={{
-                        display: "flex",
-                        justifyContent: "center",
-                        alignItems: "center",
-                      }}>
-                      <IconButton
-                        sx={{
-                          color: "#000000",
-                          width: "50px",
-                          height: "50px",
-                        }}
-                        onClick={item.onClick}>
-                        {item.icon}
-                      </IconButton>
-                    </Grid>
-                  ))}
-                </Grid>
-              ) : (
-                <Grid
-                  container
-                  spacing={2}
-                  sx={{
-                    justifyContent: "space-evenly",
-                    width: "100%",
-                    // height: "100px",
-                  }}>
-                  {[
-                    {
-                      name: "Facebook",
-
-                      icon: <FacebookIcon />,
-                      onClick: () => {
-                        // window.open("https://www.facebook.com/EthnikoTheatro/");
-                      },
-                    },
-                    {
-                      name: "X",
-
-                      icon: (
-                        <SvgIcon>
-                          <svg
-                            xmlns="http://www.w3.org/2000/svg"
-                            shape-rendering="geometricPrecision"
-                            text-rendering="geometricPrecision"
-                            image-rendering="optimizeQuality"
-                            fill-rule="evenodd"
-                            clip-rule="evenodd"
-                            viewBox="0 0 512 462.799">
-                            <path
-                              fill-rule="nonzero"
-                              d="M403.229 0h78.506L310.219 196.04 512 462.799H354.002L230.261 301.007 88.669 462.799h-78.56l183.455-209.683L0 0h161.999l111.856 147.88L403.229 0zm-27.556 415.805h43.505L138.363 44.527h-46.68l283.99 371.278z"
-                            />
-                          </svg>
-                        </SvgIcon>
-                      ),
-                      onClick: () => {
-                        // window.open("https://twitter.com/i/flow/login?redirect_after_login=%2FGNTheatre%2F");
-                      },
-                    },
-                    {
-                      name: "Youtube",
-
-                      icon: <YouTubeIcon />,
-                      onClick: () => {
-                        // window.open("https://www.youtube.com/channel/UCmOXQARlyN5W0iJ3gB7vezA");
-                      },
-                    },
-                    {
-                      name: "Instagram",
-                      icon: <InstagramIcon />,
-                      onClick: () => {
-                        // window.open("https://www.instagram.com/g.n.theatre/");
-                      },
-                    },
-                  ].map((item, index) => (
-                    <Grid
-                      item
-                      key={index}
-                      xs={3}
-                      md={3}
-                      lg={3}
-                      sx={{
-                        display: "flex",
-                        justifyContent: "center",
-                        alignItems: "center",
-                      }}>
-                      <IconButton
-                        sx={{
-                          borderRadius: 0,
-                          color: "#000000",
-                        }}
-                        onClick={item.onClick}>
-                        {item.icon}
-                      </IconButton>
-                    </Grid>
-                  ))}
-                </Grid>
-              ))}
-          </CardActions>
-
+        
           <CardContent
             sx={{
               opacity: 0,
@@ -524,7 +334,7 @@ const MenuUi = () => {
             </div> */}
           </CardContent>
 
-          <IconButton
+          {/* <IconButton
             sx={{
               opacity: 0,
               position: "absolute",
@@ -548,7 +358,7 @@ const MenuUi = () => {
                 display: "block", // Remove default image spacing
               }}
             />
-          </IconButton>
+          </IconButton> */}
         </Card>
       )}
       {/* TODO develop this*/}

@@ -142,7 +142,7 @@ const InfoPopup = () => {
                 __html: locale === "GR" ? costume.attributes.content.el : costume.attributes.content.en,
               }}></Typography>
           </CardContent>
-          <CardActions sx={{ px: PADING_X, display: "flex", justifyContent: "flex-end" }}>
+          {/* <CardActions sx={{ px: PADING_X, display: "flex", justifyContent: "flex-end" }}>
             <Button
               onClick={() => {
                 // setIsTextExpanded((prevExpanded) => !prevExpanded);
@@ -162,8 +162,8 @@ const InfoPopup = () => {
                   {isTextExpanded ? infoPopupShowLess.en : infoPopupShowMore.en}
                 </Typography>
               )} */}
-            </Button>
-          </CardActions>
+            {/* </Button> */} */}
+          {/* </CardActions> */}
         </Box>
       </Card>
     )

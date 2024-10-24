@@ -160,7 +160,7 @@ const ImageScreen = ({ setRenderScreen, renderScreen }) => {
             color: "#F1F1F1",
             fontSize: ["clamp(10px, 4vmin, 30px)"],
           }}>
-          {locale === "GR" ? "«" + enterScreenSubHeader.el + "»" : "«" + enterScreenSubHeader.en + "»"}
+          {/* {locale === "GR" ? "«" + enterScreenSubHeader.el + "»" : "«" + enterScreenSubHeader.en + "»"} */}
         </Typography>
         <Button
           ref={buttonRef} // Assign the button ref
