@@ -84,7 +84,7 @@ export default function Experience() {
       <Volume />
 
       {/* <Logo /> */}
-      <HelperPopUp />
+      {/* <HelperPopUp /> */}
       {!loadedModels && <LoadingScreen />}
       {/* <Costumes_Catalogue /> */}
 

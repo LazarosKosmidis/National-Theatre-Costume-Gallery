@@ -86,63 +86,14 @@ const InfoPopup = () => {
                 {locale === "GR" ? costume.attributes.actorRole.el : costume.attributes.actorRole.en}
               </Typography>
             }></CardHeader>
-          <CardContent sx={{ px: PADING_X }}>
-            <Typography
-              style={{
-                fontSize: MenuForPhones ? 15 : "clamp(10px,1.5vmin,18px)",
-              }}>
-              {locale === "GR" ? InfoPopupDetails.role.el : InfoPopupDetails.role.en}:{" "}
-              <b style={{ marginLeft: "10px" }}>{locale === "GR" ? costume.attributes.author.el : costume.attributes.author.en}</b>
-            </Typography>
-            <Typography
-              style={{
-                fontSize: MenuForPhones ? 15 : "clamp(10px,1.5vmin,18px)",
-              }}>
-              {locale === "GR" ? InfoPopupDetails.play.el : InfoPopupDetails.play.en}:
-              <b style={{ marginLeft: "10px" }}>
-                {locale === "GR" ? <i>{costume.attributes.playTitle.el}</i> : <i>{costume.attributes.playTitle.en}</i>}
-              </b>
-            </Typography>
-            <Typography
-              style={{
-                fontSize: MenuForPhones ? 15 : "clamp(10px,1.5vmin,18px)",
-              }}>
-              {locale === "GR" ? InfoPopupDetails.costumeDesigner.el : InfoPopupDetails.costumeDesigner.en}:
-              <>
-                <b style={{ marginLeft: "10px" }}>{locale === "GR" ? costume.attributes.creator.el : costume.attributes.creator.en}</b>
-              </>
-            </Typography>
-            <Typography
-              style={{
-                fontSize: MenuForPhones ? 15 : "clamp(10px,1.5vmin,18px)",
-              }}>
-              {locale === "GR" ? InfoPopupDetails.director.el : InfoPopupDetails.director.en}:
-              <b style={{ marginLeft: "10px" }}>{locale === "GR" ? costume.attributes.director.el : costume.attributes.director.en}</b>
-            </Typography>
-            <Typography
-              style={{
-                fontSize: MenuForPhones ? 15 : "clamp(10px,1.5vmin,18px)",
-              }}>
-              {locale === "GR" ? InfoPopupDetails.actor.el : InfoPopupDetails.actor.en}:
-              <b style={{ marginLeft: "10px" }}>{locale === "GR" ? costume.attributes.actor.el : costume.attributes.actor.en}</b>
-            </Typography>
-          </CardContent>
-          <CardContent sx={{ px: PADING_X, textAlign: "justify" }}>
-            <Typography
-              sx={{
-                fontSize: MenuForPhones ? 13 : "clamp(5px,1.3vmin,16px)",
-                height: isTextExpanded ? "250%" : "none",
-                pr: 1,
-                display: "-webkit-box",
-                overflow: MenuForPhones ? "auto" : "hidden",
-                WebkitBoxOrient: "vertical",
-                WebkitLineClamp: MenuForPhones ? (isTextExpanded ? 25 : 15) : 35,
-              }}
-              dangerouslySetInnerHTML={{
-                __html: locale === "GR" ? costume.attributes.content.el : costume.attributes.content.en,
-              }}></Typography>
-          </CardContent>
-          {/* <CardActions sx={{ px: PADING_X, display: "flex", justifyContent: "flex-end" }}>
+          <CardContent
+  sx={{
+    px: PADING_X,
+    height: MenuForPhones ? "250px" : "300px",
+  }}
+>
+</CardContent>
+          <CardActions sx={{ px: PADING_X, display: "flex", justifyContent: "flex-end" }}>
             <Button
               onClick={() => {
                 // setIsTextExpanded((prevExpanded) => !prevExpanded);
@@ -153,17 +104,8 @@ const InfoPopup = () => {
               rel="noopener noreferrer"
               sx={{ display: isTextExpanded ? "none" : "block" }} // hide button when isTextExpanded is true
             >
-              {/* {locale === "GR" ? (
-                <Typography fontSize={15} color="grey">
-                  {isTextExpanded ? infoPopupShowLess.el : infoPopupShowMore.el}
-                </Typography>
-              ) : (
-                <Typography fontSize={15} color="grey">
-                  {isTextExpanded ? infoPopupShowLess.en : infoPopupShowMore.en}
-                </Typography>
-              )} */}
-            {/* </Button> */} */}
-          {/* </CardActions> */}
+            </Button>
+          </CardActions>
         </Box>
       </Card>
     )
